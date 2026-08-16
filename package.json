@@ -28,5 +28,12 @@
       "immediately": true
     }
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SolarCrown57/dsh-mobile-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SolarCrown57/dsh-mobile-ui/issues"
+  }
 }
